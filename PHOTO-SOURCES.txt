@@ -42,3 +42,9 @@ Ankle pumps: User supplied; original license unverified
 Ankle circles: User supplied; original license unverified
 Arm circles: User supplied; original license unverified
 Hand and wrist warm-up: User supplied; original license unverified
+49: free-exercise-db / Plank (0.jpg, 1.jpg)
+50: free-exercise-db / Side_Bridge (0.jpg, 1.jpg)
+51: free-exercise-db / Reverse_Crunch (0.jpg, 1.jpg)
+52: free-exercise-db / Alternate_Heel_Touchers (0.jpg, 1.jpg)
+53: free-exercise-db / Air_Bike (0.jpg, 1.jpg)
+54: free-exercise-db / Bent-Knee_Hip_Raise (0.jpg, 1.jpg)
