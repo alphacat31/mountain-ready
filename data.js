@@ -7,3 +7,12 @@ PLANS[4]=PLANS[4].filter(n=>n!==22);
 EX.push(...[["Forearm plank", "2 \u00d7 20\u201330 sec", "Elbows under shoulders; brace abdomen, keep hips level and breathe. Use knees if needed."], ["Side plank", "2 \u00d7 15\u201320 sec per side", "Support on forearm with elbow below shoulder; lift hips, keep body aligned. Bend knees for an easier version."], ["Reverse crunches", "2 \u00d7 10", "Lie on back, knees bent; gently curl pelvis to lift hips, then lower slowly without swinging."], ["Heel taps", "2 \u00d7 12 per side", "Lie with knees bent and feet down; lift shoulders slightly and reach toward alternating heels."], ["Bicycle crunches", "2 \u00d7 10 per side", "Slowly alternate opposite elbow toward knee; avoid pulling neck or arching back."], ["Bent-knee hip raises", "2 \u00d7 10", "Lie on back with knees bent; gently draw knees toward chest and curl hips up, then lower slowly."]]);
 const CORE=[36,49,50,51,52,53,54];
 PLANS.push([36,49,50,52]);
+
+EX.push(
+["Squatted heel raises","2 × 10","Hold a shallow squat with support; lift heels slowly, lower with control. Keep knees aligned."],
+["Lateral skater steps","2 × 6 per side","Step sideways onto one foot, soften knee, pause for balance. No jumping."],
+["Lateral skater hops","2 × 6 per side","Only progress from pain-free steps and squats. Hop a short distance, land softly on forefoot and let heel settle naturally. Stop for foot or knee pain."],
+["Heel-elevated squats","2 × 10","Use a stable nonslip low wedge under both heels; squat comfortably with knees aligned. Stop for knee pain."]
+);
+const DYNAMIC=[55,56,57,58];
+PLANS.push([55,56,58]);
