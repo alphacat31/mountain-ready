@@ -16,3 +16,16 @@ EX.push(
 );
 const DYNAMIC=[55,56,57,58];
 PLANS.push([55,56,58]);
+
+EX.push(
+["Abdominal bracing","5 × 5 sec","Lie on back with knees bent. Gently tighten abdomen while breathing normally."],
+["Pelvic tilts","1 × 8","Gently flatten lower back against floor, hold two seconds, relax."],
+["Heel slides","1 × 5 per leg","Slide one heel away slowly while keeping pelvis still; return and switch."],
+["Lying marches","1 × 5 per leg","With knees bent, lift one foot slightly, lower and alternate."],
+["Wall plank","2 × 10 sec","Forearms against wall, lean slightly forward, keep body straight and breathe."],
+["Modified dead bug","1 × 5 per side","Lie on back, knees bent, arms still. Slowly lower one bent leg toward floor, return and alternate."],
+["Knee forearm plank","2 × 10 sec","Support on forearms and knees, keep hips aligned and breathe."],
+["Bent-knee side plank","2 × 10 sec per side","Lie on side, knees bent, elbow under shoulder. Lift hips gently and breathe."]
+);
+const CORE_LEVELS=[[59,60,61,62,63],[64,65,66],[36,49,50,51,52,53,54]];
+CORE.push(...CORE_LEVELS[0],...CORE_LEVELS[1]);
