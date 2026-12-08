@@ -5,3 +5,9 @@ PHOTOS[51]={"paths": ["photos/core-51-0.jpg", "photos/core-51-1.jpg"], "note": "
 PHOTOS[52]={"paths": ["photos/core-52-0.jpg", "photos/core-52-1.jpg"], "note": "Tap to enlarge.", "source": "free-exercise-db: Alternate_Heel_Touchers"};
 PHOTOS[53]={"paths": ["photos/core-53-0.jpg", "photos/core-53-1.jpg"], "note": "Tap to enlarge.", "source": "free-exercise-db: Air_Bike"};
 PHOTOS[54]={"paths": ["photos/core-54-0.jpg", "photos/core-54-1.jpg"], "note": "Tap to enlarge.", "source": "free-exercise-db: Bent-Knee_Hip_Raise"};
+// Level 1 core photos
+PHOTOS[59]={paths:["photos/core-59-0.jpg"],note:"Tap the image to enlarge.",source:"User supplied; original license unverified"};
+PHOTOS[60]={paths:["photos/core-60-0.jpg"],note:"Tap the image to enlarge.",source:"User supplied; original license unverified"};
+PHOTOS[61]={paths:["photos/core-61-0.jpg"],note:"Tap the image to enlarge.",source:"User supplied; original license unverified"};
+PHOTOS[62]={paths:["photos/core-62-0.jpg"],note:"Tap the image to enlarge.",source:"User supplied; original license unverified"};
+PHOTOS[63]={paths:["photos/core-63-0.jpg"],note:"Tap the image to enlarge.",source:"User supplied; original license unverified"};
